@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F6BFF"/>
+      <stop offset="1" stop-color="#7B3FE4"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4B8"/>
+      <stop offset="1" stop-color="#FFC63A"/>
+    </linearGradient>
+  </defs>
+  <!-- rounded background -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <!-- envelope body -->
+  <rect x="22" y="40" width="72" height="52" rx="8" fill="#FFFFFF"/>
+  <!-- envelope flap -->
+  <path d="M24 46 L58 72 L92 46" fill="none" stroke="#2F6BFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- sparkle (four-point star) -->
+  <path d="M98 22 L103 36 L117 41 L103 46 L98 60 L93 46 L79 41 L93 36 Z" fill="url(#spark)"/>
+  <!-- small sparkle -->
+  <path d="M84 66 L86.5 72.5 L93 75 L86.5 77.5 L84 84 L81.5 77.5 L75 75 L81.5 72.5 Z" fill="url(#spark)"/>
+</svg>
