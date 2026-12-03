@@ -1,0 +1,6 @@
+title: AI for Gmail
+description: Write emails with any AI, right inside Gmail.
+theme: jekyll-theme-minimal
+exclude:
+  - PLAN.md
+  - store/

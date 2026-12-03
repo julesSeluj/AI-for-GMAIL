@@ -77,9 +77,9 @@ This extension helps users write, reply to, and improve emails using AI language
 
 - [ ] Choose a final store name (see section 2 of PLAN.md)
 - [ ] Register a Chrome Web Store developer account
-- [ ] Replace placeholder icons in `src/assets/icons/` with final artwork
-- [ ] Publish `docs/PRIVACY.md` at a public URL (e.g., GitHub Pages)
-- [ ] Bump version to `1.0.0` in `src/manifest.json`
-- [ ] Run `pwsh scripts/package.ps1` to generate the zip
+- [x] Replace placeholder icons in `src/assets/icons/` with final artwork (sources: `icon.svg`, `icon-small.svg`; promo tile 440×280 in `docs/store/`)
+- [ ] Publish `docs/PRIVACY.md` at a public URL — enable GitHub Pages (Settings > Pages > Deploy from branch `master`, folder `/docs`); URL: https://julesseluj.github.io/AI-for-GMAIL/PRIVACY
+- [x] Bump version to `1.0.0` in `src/manifest.json`
+- [x] Run `pwsh scripts/package.ps1` (Windows) or `scripts/package.sh` (Linux/macOS) to generate the zip
 - [ ] Take the three screenshots listed above
 - [ ] Submit the zip and screenshots to the Chrome Web Store
